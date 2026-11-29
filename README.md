@@ -201,6 +201,12 @@ $$n = \frac{f_s \pm \Lambda_{\text{moire}}^{-1}}{f_0}$$
 
 This relation allows the microscopic phase division order $n$ to be determined from the macroscopic periodicity of the observed moiré fringes.
 
+**日本語:**  
+$n$ が極めて大きく直接の段差検出が困難な場合でも、ノギス（副尺）の原理を用いた空間ビート検波により拡大観測が可能である。干渉縞の基本空間周波数 $f_0$ に対し、空間周波数 $f_s \approx n f_0$ を持つ高密度検出器アレイでサンプリングを行うと、$C_n$ 量子化の第 $n$ 高調波と検出器格子が干渉し、差周波 $\Delta f = |f_s - n f_0|$ の巨視的なモアレ縞（波長 $\Lambda_{\text{moire}} = 1 / \Delta f$）が出現する。この関係式により、ミクロな位相分割数 $n$ をマクロなモアレ縞の周期から特定することができる。
+
+## Appendix: Numerical Simulation Source Code (Python)
+## 付録：数値シミュレーション・ソースコード（Python）
+
 
 ```python
 import numpy as np
@@ -272,6 +278,3 @@ for ax in axes[:, 1]:
 
 plt.show()
 
-
-**日本語:**  
-$n$ が極めて大きく直接の段差検出が困難な場合でも、ノギス（副尺）の原理を用いた空間ビート検波により拡大観測が可能である。干渉縞の基本空間周波数 $f_0$ に対し、空間周波数 $f_s \approx n f_0$ を持つ高密度検出器アレイでサンプリングを行うと、$C_n$ 量子化の第 $n$ 高調波と検出器格子が干渉し、差周波 $\Delta f = |f_s - n f_0|$ の巨視的なモアレ縞（波長 $\Lambda_{\text{moire}} = 1 / \Delta f$）が出現する。この関係式により、ミクロな位相分割数 $n$ をマクロなモアレ縞の周期から特定することができる。

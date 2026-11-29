@@ -155,7 +155,7 @@ Without assuming any wave equation or continuous wave propagation, Monte Carlo s
 波動方程式や連続波の伝播を一切仮定せず、「$C_n$ の離散位相に基づく単一粒子のモンテカルロ・サンプリング」のみを用いた数値シミュレーション（Google Colab / Python）により、実際の単一光子蓄積実験と一致する干渉縞の創発、および $P_1 / P_2$ 相補干渉縞の分離・合算消去が確認された。
 
 
-![Uploading cn_sampling_afterimage.png…]()
+<img width="3192" height="2504" alt="cn_sampling_afterimage" src="https://github.com/user-attachments/assets/ac066c65-75db-4043-8f3e-6a9b4f358af0" />
 
 
 ## 6. Proposals for Experimental Verification: Three Methods to Determine the Division Order $n$ of $C_n$

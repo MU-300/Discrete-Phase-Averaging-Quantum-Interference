@@ -204,6 +204,66 @@ This relation allows the microscopic phase division order $n$ to be determined f
 **日本語:**  
 $n$ が極めて大きく直接の段差検出が困難な場合でも、ノギス（副尺）の原理を用いた空間ビート検波により拡大観測が可能である。干渉縞の基本空間周波数 $f_0$ に対し、空間周波数 $f_s \approx n f_0$ を持つ高密度検出器アレイでサンプリングを行うと、$C_n$ 量子化の第 $n$ 高調波と検出器格子が干渉し、差周波 $\Delta f = |f_s - n f_0|$ の巨視的なモアレ縞（波長 $\Lambda_{\text{moire}} = 1 / \Delta f$）が出現する。この関係式により、ミクロな位相分割数 $n$ をマクロなモアレ縞の周期から特定することができる。
 
+## 7. Quantitative Predictions: Dimensionless Verification Metrics
+## 7. 定量的予測値：無次元検証指標
+
+**English:**  
+To provide falsifiable, unit-independent targets for experimentalists, this framework deduces three dimensionless quantitative predictions directly from the cyclic frame rate $C_n$ and orthogonal projection $P_1 + P_2 = 1$, without relying on human-defined measurement units (meters or seconds):
+
+**日本語:**  
+実験家に対して反証可能かつ単位系に依存しない検証ターゲットを提示するため、本体系は人間が定義した計量単位（メートルや秒）を一切使わず、循環フレームレート $C_n$ と直交射影 $P_1 + P_2 = 1$ から以下の3つの無次元定量的予測値を直接演繹する。
+
+### 7.1 Upper Bound of Visibility Deficit ($1 - V_{\max}$)
+### 7.1 ビジビリティ欠損上限（$1 - V_{\max}$）
+
+**English:**  
+Whereas continuous wave mechanics predicts an ideal interference visibility $V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = 1$, a finite phase step $\Delta\phi = \frac{2\pi}{n}$ enforces a non-zero dark-fringe floor, bounding the maximum achievable visibility strictly below unity:
+
+$$1 - V_{\max} \approx \frac{1}{2} \left( \frac{\pi}{n} \right)^2 \quad (n \gg 1)$$
+
+* **Target Benchmark ($n = 100$):** $1 - V_{\max} \approx 4.93 \times 10^{-4}$ (extinction ceiling $\approx 33.1\,\text{dB}$)
+* **Target Benchmark ($n = 1000$):** $1 - V_{\max} \approx 4.93 \times 10^{-6}$ (extinction ceiling $\approx 53.1\,\text{dB}$)
+
+**日本語:**  
+連続波動力学では干渉ビジビリティ $V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}$ の理論上限が厳密に $1$ となるのに対し、有限の位相ステップ $\Delta\phi = \frac{2\pi}{n}$ は暗線にゼロでない強度床を強制するため、到達可能な最大ビジビリティは必ず $1$ 未満の頭打ちとなる。
+
+* **検証ベンチマーク（$n = 100$ 領域）：** $1 - V_{\max} \approx 4.93 \times 10^{-4}$（消光比の限界値 $\approx 33.1\,\text{dB}$）
+* **検証ベンチマーク（$n = 1000$ 領域）：** $1 - V_{\max} \approx 4.93 \times 10^{-6}$（消光比の限界値 $\approx 53.1\,\text{dB}$）
+
+### 7.2 Discrete Step-Jump Ratio During Phase Sweeps ($\Delta I_{\max} / I_0$)
+### 7.2 位相スイープ時のステップジャンプ比（$\Delta I_{\max} / I_0$）
+
+**English:**  
+During a continuous phase sweep, the intensity does not vary smoothly; instead, it exhibits discrete staircase jumps every $\Delta\phi = 2\pi / n$. At the inflection point ($\phi \approx \pi/2$), the maximum normalized intensity jump per step is given by:
+
+$$\frac{\Delta I_{\max}}{I_0} = \frac{1}{2} \sin\left( \frac{2\pi}{n} \right) \approx \frac{\pi}{n}$$
+
+For $n = 1000$, the response curve is predicted to exhibit digital steps of $\Delta I_{\max} / I_0 \approx 3.14 \times 10^{-3}$ ($0.314\%$ of peak envelope intensity).
+
+**日本語:**  
+連続的な位相掃引（スイープ）において強度は滑らかに変化せず、$\Delta\phi = 2\pi / n$ ごとに不連続な階段ジャンプを示す。変曲点（$\phi \approx \pi/2$ 付近）における1ステップあたりの最大規格化強度ジャンプ比は上式で与えられる。$n = 1000$ の場合、応答曲線にはピーク強度の $0.314\%$（$3.14 \times 10^{-3}$）刻みのデジタルな段差（プラトー）が出現する。
+
+### 7.3 Resonance Selection Rule via Coxeter Numbers ($h = 6, 12, 24, 30$)
+### 7.3 コクセター数（$6, 12, 24, 30$）による共鳴選択則
+
+**English:**  
+When cyclic phase fibers project from higher-dimensional polytope symmetries—specifically $D_4$ (Coxeter number $h = 6$), $F_4$ / 24-cell ($h = 12$, 24 vertices), and $H_4$ / 600-cell ($h = 30$)—stable phase locking occurs at integer multiples of their fundamental cycle nodes:
+
+$$n_0 \in \{ 6k, \; 12k, \; 24k, \; 30k \} \quad (k \in \mathbb{Z}^+)$$
+
+**Experimental Selection Rule:** When varying the sampling grid frequency $f_s$ or modulation clock ratio in a moiré beat experiment, macroscopic beat contrast is predicted to peak sharply when the division ratio locks onto integer multiples of **$6, 12, 24, \text{ and } 30$**, rather than arbitrary primes.
+
+**日本語:**  
+巡回位相ファイバーが高次元ポリトープ対称性——具体的には $D_4$（コクセター数 $h = 6$）、$F_4$ / 24-cell（$h = 12$、24頂点）、および $H_4$ / 600-cell（$h = 30$）——から射影される場合、安定な位相同期はそれらの基礎サイクル節点の整数倍において成立する。
+
+**実験上の選択則：** モアレ検波実験においてサンプリング格子周波数 $f_s$ や変調クロック比を掃引した際、任意の素数比ではなく、分割比が **$6, 12, 24, 30$ の整数倍**に同期したときに巨視的ビートのコントラストが鋭く極大化する。
+
+| Verification Metric / 検証指標 | Standard Wave Mechanics / 従来の連続波動力学 | Present Model ($C_n$ / $P_1 + P_2 = 1$) / 本体系の予測 |
+| :--- | :--- | :--- |
+| **Visibility Deficit ($1 - V_{\max}$)**<br>ビジビリティ欠損上限 | $0$ (ideal $V = 1$ in noise-free limit)<br>$0$（無雑音極限で理想値 $V = 1$） | **$\approx \frac{\pi^2}{2n^2}$** (hard physical floor)<br>**$\approx \frac{\pi^2}{2n^2}$**（越えられない物理的床） |
+| **Phase-Sweep Step Ratio ($\Delta I_{\max}/I_0$)**<br>位相掃引ステップジャンプ比 | $0$ (infinitesimally smooth curve)<br>$0$（無限に滑らかな連続曲線） | **$\approx \frac{\pi}{n}$** (quantized staircase plateaus)<br>**$\approx \frac{\pi}{n}$**（量子化された階段プラトー） |
+| **Moiré Resonance Nodes**<br>モアレ共鳴の選択則 | None (uniform across all ratios)<br>なし（すべての周波数比で一様） | **Multiples of $6, 12, 24, 30$** ($D_4, F_4, H_4$ nodes)<br>**$6, 12, 24, 30$ の整数倍**（対称性ノード） |
+
 ## Appendix: Numerical Simulation Source Code (Python)
 ## 付録：数値シミュレーション・ソースコード（Python）
 

@@ -154,6 +154,50 @@ Without assuming any wave equation or continuous wave propagation, Monte Carlo s
 **日本語:**  
 波動方程式や連続波の伝播を一切仮定せず、「$C_n$ の離散位相に基づく単一粒子のモンテカルロ・サンプリング」のみを用いた数値シミュレーション（Google Colab / Python）により、実際の単一光子蓄積実験と一致する干渉縞の創発、および $P_1 / P_2$ 相補干渉縞の分離・合算消去が確認された。
 
+## 6. Proposals for Experimental Verification: Three Methods to Determine the Division Order $n$ of $C_n$
+## 6. 実験的検証への提案：$C_n$ 分割数 $n$ を特定する3つの実験手法
+
+**English:**  
+To experimentally distinguish between the continuous phase model ($n \to \infty$) and the present model (finite cyclic frame rate $C_n$), and to determine the fundamental division order $n$, three experimental approaches are proposed:
+
+**日本語:**  
+連続位相モデル（$n \to \infty$）と本モデル（有限の循環フレームレート $C_n$）を実験的に区別し、基礎となる分割数 $n$ を特定するためには、以下の3つの観測アプローチが有効である。
+
+### 6.1 Extinction Ratio Limit Measurement (Deducing $n$ from Residual Dark-Fringe Intensity)
+### 6.1 消光比の限界測定（暗線の残留強度からの逆算）
+
+**English:**  
+In a continuous model, the minimum intensity $I_{\min}$ at a dark fringe is strictly $0$. Under a finite $C_n$, a maximum phase quantization error of $\frac{\Delta\phi}{2} = \frac{\pi}{n}$ remains, lifting the dark-fringe minimum above zero to form a finite intensity floor:
+
+$$I_{\min} \approx \frac{I_0}{2} \left( 1 - \cos\left(\frac{\pi}{n}\right) \right) \approx \frac{I_0}{4} \left(\frac{\pi}{n}\right)^2 \quad (n \gg 1)$$
+
+By measuring the upper bound of interference visibility $V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}$ in an ultra-high-precision, high-sample-count single-photon interferometer, $n$ can be deduced directly via:
+
+$$n \approx \frac{\pi}{2} \sqrt{\frac{I_0}{I_{\min}}}$$
+
+**日本語:**  
+連続モデルでは暗線における最小強度 $I_{\min}$ は厳密に $0$ となるが、有限の $C_n$ では最大 $\frac{\Delta\phi}{2} = \frac{\pi}{n}$ の位相量子化誤差が残るため、暗線の強度がゼロにならず一定の床（フロア）を持つ。超高精度・大サンプル数の単一光子干渉計において干渉ビジビリティ $V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}$ の上限値を測定することで、上式より $n$ を逆算できる。
+
+### 6.2 Phase Sweep Measurement (Detection of Stepped Plateaus)
+### 6.2 位相スイープ測定（階段状プラトーの検出）
+
+**English:**  
+With the detector position $x$ fixed, a precision phase shifter (such as an electro-optic modulator) is inserted into one path to continuously sweep the phase difference $\phi$ from $0$ to $2\pi$. If the underlying phase is discretized onto $C_n$, the photon count rate will not trace a smooth cosine curve; instead, it will form a staircase wave consisting of constant plateaus of width $\Delta\phi = 2\pi/n$ separated by discrete jumps. Counting the number of discrete steps per $2\pi$ sweep directly yields $n$.
+
+**日本語:**  
+検出器位置 $x$ を固定し、片方の経路に精密な位相シフタ（電気光学変調器等）を挿入して位相差 $\phi$ を $0$ から $2\pi$ まで連続的に掃引する。位相が $C_n$ に離散化されている場合、カウント数は滑らかな余弦曲線ではなく、$\Delta\phi = 2\pi/n$ ごとに一定のプラトー（平坦部）と不連続なジャンプを繰り返す階段波となる。$2\pi$ 掃引あたりのジャンプ回数が $n$ を直接与える。
+
+### 6.3 Moiré (Spatial Beat) Detection Against a Detector Grid
+### 6.3 検出器格子とのモアレ（空間ビート）検波
+
+**English:**  
+Even when $n$ is too large for direct step resolution, macroscopic magnification is achievable using spatial beat detection based on the vernier principle. Sampling an interference pattern of fundamental spatial frequency $f_0$ with a high-density detector array of spatial frequency $f_s \approx n f_0$ causes the $n$-th harmonic of the $C_n$ quantization to beat against the detector grid, producing macroscopic moiré fringes of difference frequency $\Delta f = |f_s - n f_0|$ (wavelength $\Lambda_{\text{moire}} = 1 / \Delta f$):
+
+$$n = \frac{f_s \pm \Lambda_{\text{moire}}^{-1}}{f_0}$$
+
+This relation allows the microscopic phase division order $n$ to be determined from the macroscopic periodicity of the observed moiré fringes.
+
+
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
@@ -224,48 +268,6 @@ for ax in axes[:, 1]:
 
 plt.show()
 
-## 6. Proposals for Experimental Verification: Three Methods to Determine the Division Order $n$ of $C_n$
-## 6. 実験的検証への提案：$C_n$ 分割数 $n$ を特定する3つの実験手法
-
-**English:**  
-To experimentally distinguish between the continuous phase model ($n \to \infty$) and the present model (finite cyclic frame rate $C_n$), and to determine the fundamental division order $n$, three experimental approaches are proposed:
-
-**日本語:**  
-連続位相モデル（$n \to \infty$）と本モデル（有限の循環フレームレート $C_n$）を実験的に区別し、基礎となる分割数 $n$ を特定するためには、以下の3つの観測アプローチが有効である。
-
-### 6.1 Extinction Ratio Limit Measurement (Deducing $n$ from Residual Dark-Fringe Intensity)
-### 6.1 消光比の限界測定（暗線の残留強度からの逆算）
-
-**English:**  
-In a continuous model, the minimum intensity $I_{\min}$ at a dark fringe is strictly $0$. Under a finite $C_n$, a maximum phase quantization error of $\frac{\Delta\phi}{2} = \frac{\pi}{n}$ remains, lifting the dark-fringe minimum above zero to form a finite intensity floor:
-
-$$I_{\min} \approx \frac{I_0}{2} \left( 1 - \cos\left(\frac{\pi}{n}\right) \right) \approx \frac{I_0}{4} \left(\frac{\pi}{n}\right)^2 \quad (n \gg 1)$$
-
-By measuring the upper bound of interference visibility $V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}$ in an ultra-high-precision, high-sample-count single-photon interferometer, $n$ can be deduced directly via:
-
-$$n \approx \frac{\pi}{2} \sqrt{\frac{I_0}{I_{\min}}}$$
-
-**日本語:**  
-連続モデルでは暗線における最小強度 $I_{\min}$ は厳密に $0$ となるが、有限の $C_n$ では最大 $\frac{\Delta\phi}{2} = \frac{\pi}{n}$ の位相量子化誤差が残るため、暗線の強度がゼロにならず一定の床（フロア）を持つ。超高精度・大サンプル数の単一光子干渉計において干渉ビジビリティ $V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}$ の上限値を測定することで、上式より $n$ を逆算できる。
-
-### 6.2 Phase Sweep Measurement (Detection of Stepped Plateaus)
-### 6.2 位相スイープ測定（階段状プラトーの検出）
-
-**English:**  
-With the detector position $x$ fixed, a precision phase shifter (such as an electro-optic modulator) is inserted into one path to continuously sweep the phase difference $\phi$ from $0$ to $2\pi$. If the underlying phase is discretized onto $C_n$, the photon count rate will not trace a smooth cosine curve; instead, it will form a staircase wave consisting of constant plateaus of width $\Delta\phi = 2\pi/n$ separated by discrete jumps. Counting the number of discrete steps per $2\pi$ sweep directly yields $n$.
-
-**日本語:**  
-検出器位置 $x$ を固定し、片方の経路に精密な位相シフタ（電気光学変調器等）を挿入して位相差 $\phi$ を $0$ から $2\pi$ まで連続的に掃引する。位相が $C_n$ に離散化されている場合、カウント数は滑らかな余弦曲線ではなく、$\Delta\phi = 2\pi/n$ ごとに一定のプラトー（平坦部）と不連続なジャンプを繰り返す階段波となる。$2\pi$ 掃引あたりのジャンプ回数が $n$ を直接与える。
-
-### 6.3 Moiré (Spatial Beat) Detection Against a Detector Grid
-### 6.3 検出器格子とのモアレ（空間ビート）検波
-
-**English:**  
-Even when $n$ is too large for direct step resolution, macroscopic magnification is achievable using spatial beat detection based on the vernier principle. Sampling an interference pattern of fundamental spatial frequency $f_0$ with a high-density detector array of spatial frequency $f_s \approx n f_0$ causes the $n$-th harmonic of the $C_n$ quantization to beat against the detector grid, producing macroscopic moiré fringes of difference frequency $\Delta f = |f_s - n f_0|$ (wavelength $\Lambda_{\text{moire}} = 1 / \Delta f$):
-
-$$n = \frac{f_s \pm \Lambda_{\text{moire}}^{-1}}{f_0}$$
-
-This relation allows the microscopic phase division order $n$ to be determined from the macroscopic periodicity of the observed moiré fringes.
 
 **日本語:**  
 $n$ が極めて大きく直接の段差検出が困難な場合でも、ノギス（副尺）の原理を用いた空間ビート検波により拡大観測が可能である。干渉縞の基本空間周波数 $f_0$ に対し、空間周波数 $f_s \approx n f_0$ を持つ高密度検出器アレイでサンプリングを行うと、$C_n$ 量子化の第 $n$ 高調波と検出器格子が干渉し、差周波 $\Delta f = |f_s - n f_0|$ の巨視的なモアレ縞（波長 $\Lambda_{\text{moire}} = 1 / \Delta f$）が出現する。この関係式により、ミクロな位相分割数 $n$ をマクロなモアレ縞の周期から特定することができる。

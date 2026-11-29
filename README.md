@@ -277,4 +277,3 @@ for ax in axes[:, 1]:
     ax.grid(True, linestyle=':', alpha=0.6)
 
 plt.show()
-

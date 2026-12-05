@@ -48,12 +48,12 @@ This white paper reformulates the "wave interference fringes" observed in double
 4. **Experimental Testability of the $C_n$ Frame Rate:** Unlike the continuous limit ($n \to \infty$), a finite division number $n$ leaves measurable signatures—extinction ratio limits (residual dark-fringe intensity), stepped plateaus during phase sweeps, and spatial moiré beats against a detector grid—allowing $n$ to be deduced experimentally.
 
 **日本語:**  
-本白書は、二重スリット実験および量子消しゴム実験において観測される「波動干渉縞」を、空間を伝播する連続的な物理的波としてではなく、**離散的な循環フレームレート $C_n$ 上のサンプリング残像（位相平均化）**として再定式化するものである。基礎となる状態空間を恒等演算子の直交分解 $P_1 + P_2 = 1$（$P_1 P_2 = 0$）によって記述することで、以下の現象が追加の神秘的仮定なしに純粋な代数・幾何学的操作として導かれる。
+本白書は、二重スリット実験および量子消しゴム実験において観測される「波動干渉縞」を、空間を伝播する連続的な物理的波としてではなく、**離散的な循環フレームレート $C_n$ 上のサンプリング残像（位相平均化）**として再定式化するものである。基礎となる状態空間を恒等演算子の直交分解 $P_1 + P_2 = 1$ （ $P_1 P_2 = 0$ ）によって記述することで、以下の現象が追加の神秘的仮定なしに純粋な代数・幾何学的操作として導かれる。
 
-1. **干渉縞の創発：** 毎回異なる離散位相 $k \in C_n$ を経て着弾する単一粒子の軌跡が、$P_1$ 射影面上で統計的に位相平均化されることで、連続的な干渉縞（残像）を形成する。
+1. **干渉縞の創発：** 毎回異なる離散位相 $k \in C_n$ を経て着弾する単一粒子の軌跡が、 $P_1$ 射影面上で統計的に位相平均化されることで、連続的な干渉縞（残像）を形成する。
 2. **経路特定による縞の消失：** 経路情報の確定は、経路間の相対位相自由度を担っていた $P_2$ 空間の**アポトーシス（不要な自由度の自発的消去）**を引き起こし、干渉項を消滅させる。
-3. **量子消しゴムの相補性：** $+45^\circ$ と $-45^\circ$ の直交基底への再射影（$P_1, P_2$）は、互いに明暗が反転した2つの相補的な干渉縞を分離抽出し、両者を合算（$P_1 + P_2 = 1$）すると再び縞が完全に相殺される。
-4. **$C_n$ フレームレートの実験的検証可能性：** 連続極限（$n \to \infty$）とは異なり、有限の分割数 $n$ は「消光比の限界（暗線の底上げ）」「位相スイープ時の階段状プラトー」「サンプリング格子とのモアレ（空間ビート）」として実験的に逆算・特定可能である。
+3. **量子消しゴムの相補性：** $+45^\circ$ と $-45^\circ$ の直交基底への再射影（ $P_1, P_2$ ）は、互いに明暗が反転した2つの相補的な干渉縞を分離抽出し、両者を合算（ $P_1 + P_2 = 1$ ）すると再び縞が完全に相殺される。
+4. **$C_n$ フレームレートの実験的検証可能性：** 連続極限（ $n \to \infty$ ）とは異なり、有限の分割数 $n$ は「消光比の限界（暗線の底上げ）」「位相スイープ時の階段状プラトー」「サンプリング格子とのモアレ（空間ビート）」として実験的に逆算・特定可能である。
 
 ---
 
@@ -78,7 +78,7 @@ Let $P_1$ be the projection operator onto the observable manifest subspace, and 
 $$P_1 + P_2 = 1, \qquad P_1 P_2 = P_2 P_1 = 0, \qquad P_1^2 = P_1, \qquad P_2^2 = P_2$$
 
 **日本語:**  
-観測可能な顕在空間への射影演算子を $P_1$、観測から切り捨てられる潜在位相自由度（余剰自由度）への直交補空間射影を $P_2$ とする。これらは厳密な直交射影の公理を満たす。
+観測可能な顕在空間への射影演算子を $P_1$ 、観測から切り捨てられる潜在位相自由度（余剰自由度）への直交補空間射影を $P_2$ とする。これらは厳密な直交射影の公理を満たす。
 
 ---
 
@@ -90,14 +90,14 @@ $$P_1 + P_2 = 1, \qquad P_1 P_2 = P_2 P_1 = 0, \qquad P_1^2 = P_1, \qquad P_2^2 
 Each single emission event from the source corresponds to sampling a specific discrete phase state $k$ on $C_n$. Because the initial phase $k$ differs from shot to shot, the non-commutative unique factorization path (trajectory) varies with every emission, landing at a single distinct point on the screen ($P_1$ projection plane).
 
 **日本語:**  
-源から放出される1発ごとの事象は、巡回群 $C_n$ 上の特定の離散位相状態 $k$ をサンプリングする行為に対応する。発射ごとに初期位相 $k$ が異なるため、非可換な単元分解の経路（トラジェクトリ）は毎回異なり、スクリーン（$P_1$ 射影面）上の異なる1点に着弾する。
+源から放出される1発ごとの事象は、巡回群 $C_n$ 上の特定の離散位相状態 $k$ をサンプリングする行為に対応する。発射ごとに初期位相 $k$ が異なるため、非可換な単元分解の経路（トラジェクトリ）は毎回異なり、スクリーン（ $P_1$ 射影面）上の異なる1点に着弾する。
 
 ### 2.2 Emergence of Interference Fringes via Phase Averaging / 位相平均化による干渉縞の創発
 **English:**  
 While a single impact is merely a discrete point, accumulating samples over $N \gg n$ sweeps all phases of $C_n$, generating the afterimage intensity distribution $I(x)$ on $P_1$.
 
 **日本語:**  
-単一の着弾は離散的な点にすぎないが、サンプル数 $N \gg n$ にわたって蓄積（位相平均化）を行うと、$C_n$ の全位相が掃引され、$P_1$ 上の残像強度分布 $I(x)$ が立ち上がる。
+単一の着弾は離散的な点にすぎないが、サンプル数 $N \gg n$ にわたって蓄積（位相平均化）を行うと、 $C_n$ の全位相が掃引され、 $P_1$ 上の残像強度分布 $I(x)$ が立ち上がる。
 
 | Observation Stage / 観測段階 | State in $C_n$ / $P_1$ Space / 空間状態 | Screen Afterimage / スクリーン上の残像 |
 | :--- | :--- | :--- |
@@ -110,7 +110,7 @@ While a single impact is merely a discrete point, accumulating samples over $N \
 Placing detectors immediately after the slits to identify Slit $A$ versus Slit $B$ enforces a local boundary condition on the total space $1$. Consequently, the degrees of freedom in $P_2$ that maintained the relative phase $\Delta\theta \in C_n$ between the two paths undergo **apoptosis ($P_2 \to 0$)**. With the cyclic phase link severed, the sampling sequences through Slit $A$ and Slit $B$ decouple into two independent classical paths, reducing the afterimage to a simple sum of single-peak distributions $I_A(x) + I_B(x)$.
 
 **日本語:**  
-スリット直後に検出器を配置し、「スリット $A$ かスリット $B$ か」を特定する操作は、全空間 $1$ に対して局所的な境界条件を強制する操作である。これにより、両経路間の位相差 $\Delta\theta \in C_n$ を保持していた $P_2$ 空間の自由度が**アポトーシス（自発的消去：$P_2 \to 0$）**を起こす。$P_2$ という位相の接続環が切断された結果、スリット $A$ とスリット $B$ のサンプリング系列は独立した2つの古典的パスに分断され、残像は単峰分布の単純和 $I_A(x) + I_B(x)$ へと退化する。
+スリット直後に検出器を配置し、「スリット $A$ かスリット $B$ か」を特定する操作は、全空間 $1$ に対して局所的な境界条件を強制する操作である。これにより、両経路間の位相差 $\Delta\theta \in C_n$ を保持していた $P_2$ 空間の自由度が**アポトーシス（自発的消去： $P_2 \to 0$ ）**を起こす。 $P_2$ という位相の接続環が切断された結果、スリット $A$ とスリット $B$ のサンプリング系列は独立した2つの古典的パスに分断され、残像は単峰分布の単純和 $I_A(x) + I_B(x)$ へと退化する。
 
 ---
 
@@ -126,7 +126,7 @@ $$\vert{}\Psi\rangle = \frac{1}{\sqrt{2}} \left( \vert{}A\rangle \otimes \vert{}
 Averaging over all events without distinguishing $\vert{}0\rangle$ and $\vert{}1\rangle$ eliminates the cross-interference term due to orthogonality ($\langle 0 \vert{} 1 \rangle = 0$).
 
 **日本語:**  
-スリット $A, B$ の空間状態 $\vert{}A\rangle, \vert{}B\rangle$ に、直交する内部基底 $\vert{}0\rangle, \vert{}1\rangle$（例：縦偏光・横偏光）を結合させると、合成状態は上式となる。内部基底を区別せず全平均をとると、直交性 $\langle 0 \vert{} 1 \rangle = 0$ により交差項（干渉項）はゼロとなり、干渉縞は消失する。
+スリット $A, B$ の空間状態 $\vert{}A\rangle, \vert{}B\rangle$ に、直交する内部基底 $\vert{}0\rangle, \vert{}1\rangle$ （例：縦偏光・横偏光）を結合させると、合成状態は上式となる。内部基底を区別せず全平均をとると、直交性 $\langle 0 \vert{} 1 \rangle = 0$ により交差項（干渉項）はゼロとなり、干渉縞は消失する。
 
 ### 3.2 $+45^\circ$ and $-45^\circ$ Orthogonal Projections ($P_1, P_2$) / 直交射影の定義
 **English:**  
@@ -153,7 +153,7 @@ $$I_{\text{total}}(x) = I_{P_1}(x) + I_{P_2}(x) = I_0(x)$$
 Thus, the quantum eraser is not a retroactive restoration of a destroyed wave, but a **boundary selection that extracts one of two complementary afterimages ($P_1$ or $P_2$) orthogonally hidden within the total space $1$**.
 
 **日本語:**  
-$P_1$ と $P_2$ は明暗が厳密に反転した干渉縞を形成し、両者を全空間 $1 = P_1 + P_2$ 上で合算すると $\cos\phi_n(x)$ が完全に相殺される。すなわち、量子消しゴムとは「消えた波が過去に戻って復活する現象」ではなく、**全空間 $1$ の中に直交分離して隠れていた2つの相補的残像（$P_1$ と $P_2$）の一方を、境界選択によって切り出す操作**である。
+$P_1$ と $P_2$ は明暗が厳密に反転した干渉縞を形成し、両者を全空間 $1 = P_1 + P_2$ 上で合算すると $\cos\phi_n(x)$ が完全に相殺される。すなわち、量子消しゴムとは「消えた波が過去に戻って復活する現象」ではなく、**全空間 $1$ の中に直交分離して隠れていた2つの相補的残像（ $P_1$ と $P_2$ ）の一方を、境界選択によって切り出す操作**である。
 
 ---
 
@@ -178,20 +178,20 @@ Varying the division order $n$ alters the phase quantization step $\Delta\phi = 
 Without assuming any wave equation or continuous wave propagation, Monte Carlo single-particle sampling governed purely by discrete $C_n$ phases (implemented in Python / Google Colab) reproduces the emergence of interference fringes matching actual single-photon accumulation experiments, as well as the separation and sum-cancellation of complementary $P_1 / P_2$ fringes.
 
 **日本語:**  
-波動方程式や連続波の伝播を一切仮定せず、「$C_n$ の離散位相に基づく単一粒子のモンテカルロ・サンプリング」のみを用いた数値シミュレーション（Google Colab / Python）により、実際の単一光子蓄積実験と一致する干渉縞の創発、および $P_1 / P_2$ 相補干渉縞の分離・合算消去が確認された。
+波動方程式や連続波の伝播を一切仮定せず、「 $C_n$ の離散位相に基づく単一粒子のモンテカルロ・サンプリング」のみを用いた数値シミュレーション（Google Colab / Python）により、実際の単一光子蓄積実験と一致する干渉縞の創発、および $P_1 / P_2$ 相補干渉縞の分離・合算消去が確認された。
 
 
 <img width="3192" height="2504" alt="cn_sampling_afterimage" src="https://github.com/user-attachments/assets/ac066c65-75db-4043-8f3e-6a9b4f358af0" />
 
 
 ## 6. Proposals for Experimental Verification: Three Methods to Determine the Division Order $n$ of $C_n$
-## 6. 実験的検証への提案：$C_n$ 分割数 $n$ を特定する3つの実験手法
+## 6. 実験的検証への提案： $C_n$ 分割数 $n$ を特定する3つの実験手法
 
 **English:**  
 To experimentally distinguish between the continuous phase model ($n \to \infty$) and the present model (finite cyclic frame rate $C_n$), and to determine the fundamental division order $n$, three experimental approaches are proposed:
 
 **日本語:**  
-連続位相モデル（$n \to \infty$）と本モデル（有限の循環フレームレート $C_n$）を実験的に区別し、基礎となる分割数 $n$ を特定するためには、以下の3つの観測アプローチが有効である。
+連続位相モデル（ $n \to \infty$ ）と本モデル（有限の循環フレームレート $C_n$ ）を実験的に区別し、基礎となる分割数 $n$ を特定するためには、以下の3つの観測アプローチが有効である。
 
 ### 6.1 Extinction Ratio Limit Measurement (Deducing $n$ from Residual Dark-Fringe Intensity)
 ### 6.1 消光比の限界測定（暗線の残留強度からの逆算）
@@ -215,7 +215,7 @@ $$n \approx \frac{\pi}{2} \sqrt{\frac{I_0}{I_{\min}}}$$
 With the detector position $x$ fixed, a precision phase shifter (such as an electro-optic modulator) is inserted into one path to continuously sweep the phase difference $\phi$ from $0$ to $2\pi$. If the underlying phase is discretized onto $C_n$, the photon count rate will not trace a smooth cosine curve; instead, it will form a staircase wave consisting of constant plateaus of width $\Delta\phi = 2\pi/n$ separated by discrete jumps. Counting the number of discrete steps per $2\pi$ sweep directly yields $n$.
 
 **日本語:**  
-検出器位置 $x$ を固定し、片方の経路に精密な位相シフタ（電気光学変調器等）を挿入して位相差 $\phi$ を $0$ から $2\pi$ まで連続的に掃引する。位相が $C_n$ に離散化されている場合、カウント数は滑らかな余弦曲線ではなく、$\Delta\phi = 2\pi/n$ ごとに一定のプラトー（平坦部）と不連続なジャンプを繰り返す階段波となる。$2\pi$ 掃引あたりのジャンプ回数が $n$ を直接与える。
+検出器位置 $x$ を固定し、片方の経路に精密な位相シフタ（電気光学変調器等）を挿入して位相差 $\phi$ を $0$ から $2\pi$ まで連続的に掃引する。位相が $C_n$ に離散化されている場合、カウント数は滑らかな余弦曲線ではなく、 $\Delta\phi = 2\pi/n$ ごとに一定のプラトー（平坦部）と不連続なジャンプを繰り返す階段波となる。 $2\pi$ 掃引あたりのジャンプ回数が $n$ を直接与える。
 
 ### 6.3 Moiré (Spatial Beat) Detection Against a Detector Grid
 ### 6.3 検出器格子とのモアレ（空間ビート）検波
@@ -228,7 +228,7 @@ $$n = \frac{f_s \pm \Lambda_{\text{moire}}^{-1}}{f_0}$$
 This relation allows the microscopic phase division order $n$ to be determined from the macroscopic periodicity of the observed moiré fringes.
 
 **日本語:**  
-$n$ が極めて大きく直接の段差検出が困難な場合でも、ノギス（副尺）の原理を用いた空間ビート検波により拡大観測が可能である。干渉縞の基本空間周波数 $f_0$ に対し、空間周波数 $f_s \approx n f_0$ を持つ高密度検出器アレイでサンプリングを行うと、$C_n$ 量子化の第 $n$ 高調波と検出器格子が干渉し、差周波 $\Delta f = |f_s - n f_0|$ の巨視的なモアレ縞（波長 $\Lambda_{\text{moire}} = 1 / \Delta f$）が出現する。この関係式により、ミクロな位相分割数 $n$ をマクロなモアレ縞の周期から特定することができる。
+$n$ が極めて大きく直接の段差検出が困難な場合でも、ノギス（副尺）の原理を用いた空間ビート検波により拡大観測が可能である。干渉縞の基本空間周波数 $f_0$ に対し、空間周波数 $f_s \approx n f_0$ を持つ高密度検出器アレイでサンプリングを行うと、 $C_n$ 量子化の第 $n$ 高調波と検出器格子が干渉し、差周波 $\Delta f = |f_s - n f_0|$ の巨視的なモアレ縞（波長 $\Lambda_{\text{moire}} = 1 / \Delta f$ ）が出現する。この関係式により、ミクロな位相分割数 $n$ をマクロなモアレ縞の周期から特定することができる。
 
 ## 7. Quantitative Predictions: Dimensionless Verification Metrics
 ## 7. 定量的予測値：無次元検証指標
@@ -240,7 +240,7 @@ To provide falsifiable, unit-independent targets for experimentalists, this fram
 実験家に対して反証可能かつ単位系に依存しない検証ターゲットを提示するため、本体系は人間が定義した計量単位（メートルや秒）を一切使わず、循環フレームレート $C_n$ と直交射影 $P_1 + P_2 = 1$ から以下の3つの無次元定量的予測値を直接演繹する。
 
 ### 7.1 Upper Bound of Visibility Deficit ($1 - V_{\max}$)
-### 7.1 ビジビリティ欠損上限（$1 - V_{\max}$）
+### 7.1 ビジビリティ欠損上限（ $1 - V_{\max}$ ）
 
 **English:**  
 Whereas continuous wave mechanics predicts an ideal interference visibility $V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}} = 1$, a finite phase step $\Delta\phi = \frac{2\pi}{n}$ enforces a non-zero dark-fringe floor, bounding the maximum achievable visibility strictly below unity:
@@ -253,11 +253,11 @@ $$1 - V_{\max} \approx \frac{1}{2} \left( \frac{\pi}{n} \right)^2 \quad (n \gg 1
 **日本語:**  
 連続波動力学では干渉ビジビリティ $V = \frac{I_{\max} - I_{\min}}{I_{\max} + I_{\min}}$ の理論上限が厳密に $1$ となるのに対し、有限の位相ステップ $\Delta\phi = \frac{2\pi}{n}$ は暗線にゼロでない強度床を強制するため、到達可能な最大ビジビリティは必ず $1$ 未満の頭打ちとなる。
 
-* **検証ベンチマーク（$n = 100$ 領域）：** $1 - V_{\max} \approx 4.93 \times 10^{-4}$（消光比の限界値 $\approx 33.1\,\text{dB}$）
-* **検証ベンチマーク（$n = 1000$ 領域）：** $1 - V_{\max} \approx 4.93 \times 10^{-6}$（消光比の限界値 $\approx 53.1\,\text{dB}$）
+* **検証ベンチマーク（ $n = 100$ 領域）：** $1 - V_{\max} \approx 4.93 \times 10^{-4}$ （消光比の限界値 $\approx 33.1\,\text{dB}$ ）
+* **検証ベンチマーク（ $n = 1000$ 領域）：** $1 - V_{\max} \approx 4.93 \times 10^{-6}$ （消光比の限界値 $\approx 53.1\,\text{dB}$ ）
 
 ### 7.2 Discrete Step-Jump Ratio During Phase Sweeps ($\Delta I_{\max} / I_0$)
-### 7.2 位相スイープ時のステップジャンプ比（$\Delta I_{\max} / I_0$）
+### 7.2 位相スイープ時のステップジャンプ比（ $\Delta I_{\max} / I_0$ ）
 
 **English:**  
 During a continuous phase sweep, the intensity does not vary smoothly; instead, it exhibits discrete staircase jumps every $\Delta\phi = 2\pi / n$. At the inflection point ($\phi \approx \pi/2$), the maximum normalized intensity jump per step is given by:
@@ -267,10 +267,10 @@ $$\frac{\Delta I_{\max}}{I_0} = \frac{1}{2} \sin\left( \frac{2\pi}{n} \right) \a
 For $n = 1000$, the response curve is predicted to exhibit digital steps of $\Delta I_{\max} / I_0 \approx 3.14 \times 10^{-3}$ ($0.314\%$ of peak envelope intensity).
 
 **日本語:**  
-連続的な位相掃引（スイープ）において強度は滑らかに変化せず、$\Delta\phi = 2\pi / n$ ごとに不連続な階段ジャンプを示す。変曲点（$\phi \approx \pi/2$ 付近）における1ステップあたりの最大規格化強度ジャンプ比は上式で与えられる。$n = 1000$ の場合、応答曲線にはピーク強度の $0.314\%$（$3.14 \times 10^{-3}$）刻みのデジタルな段差（プラトー）が出現する。
+連続的な位相掃引（スイープ）において強度は滑らかに変化せず、 $\Delta\phi = 2\pi / n$ ごとに不連続な階段ジャンプを示す。変曲点（ $\phi \approx \pi/2$ 付近）における1ステップあたりの最大規格化強度ジャンプ比は上式で与えられる。 $n = 1000$ の場合、応答曲線にはピーク強度の $0.314\%$ （ $3.14 \times 10^{-3}$ ）刻みのデジタルな段差（プラトー）が出現する。
 
 ### 7.3 Resonance Selection Rule via Coxeter Numbers ($h = 6, 12, 24, 30$)
-### 7.3 コクセター数（$6, 12, 24, 30$）による共鳴選択則
+### 7.3 コクセター数（ $6, 12, 24, 30$ ）による共鳴選択則
 
 **English:**  
 When cyclic phase fibers project from higher-dimensional polytope symmetries—specifically $D_4$ (Coxeter number $h = 6$), $F_4$ / 24-cell ($h = 12$, 24 vertices), and $H_4$ / 600-cell ($h = 30$)—stable phase locking occurs at integer multiples of their fundamental cycle nodes:
@@ -280,14 +280,14 @@ $$n_0 \in \{ 6k, \; 12k, \; 24k, \; 30k \} \quad (k \in \mathbb{Z}^+)$$
 **Experimental Selection Rule:** When varying the sampling grid frequency $f_s$ or modulation clock ratio in a moiré beat experiment, macroscopic beat contrast is predicted to peak sharply when the division ratio locks onto integer multiples of **$6, 12, 24, \text{ and } 30$**, rather than arbitrary primes.
 
 **日本語:**  
-巡回位相ファイバーが高次元ポリトープ対称性——具体的には $D_4$（コクセター数 $h = 6$）、$F_4$ / 24-cell（$h = 12$、24頂点）、および $H_4$ / 600-cell（$h = 30$）——から射影される場合、安定な位相同期はそれらの基礎サイクル節点の整数倍において成立する。
+巡回位相ファイバーが高次元ポリトープ対称性——具体的には $D_4$ （コクセター数 $h = 6$ ）、 $F_4$ / 24-cell（ $h = 12$ 、24頂点）、および $H_4$ / 600-cell（ $h = 30$ ）——から射影される場合、安定な位相同期はそれらの基礎サイクル節点の整数倍において成立する。
 
 **実験上の選択則：** モアレ検波実験においてサンプリング格子周波数 $f_s$ や変調クロック比を掃引した際、任意の素数比ではなく、分割比が **$6, 12, 24, 30$ の整数倍**に同期したときに巨視的ビートのコントラストが鋭く極大化する。
 
 | Verification Metric / 検証指標 | Standard Wave Mechanics / 従来の連続波動力学 | Present Model ($C_n$ / $P_1 + P_2 = 1$) / 本体系の予測 |
 | :--- | :--- | :--- |
-| **Visibility Deficit ($1 - V_{\max}$)**<br>ビジビリティ欠損上限 | $0$ (ideal $V = 1$ in noise-free limit)<br>$0$（無雑音極限で理想値 $V = 1$） | **$\approx \frac{\pi^2}{2n^2}$** (hard physical floor)<br>**$\approx \frac{\pi^2}{2n^2}$**（越えられない物理的床） |
-| **Phase-Sweep Step Ratio ($\Delta I_{\max}/I_0$)**<br>位相掃引ステップジャンプ比 | $0$ (infinitesimally smooth curve)<br>$0$（無限に滑らかな連続曲線） | **$\approx \frac{\pi}{n}$** (quantized staircase plateaus)<br>**$\approx \frac{\pi}{n}$**（量子化された階段プラトー） |
+| **Visibility Deficit ($1 - V_{\max}$)**<br>ビジビリティ欠損上限 | $0$ (ideal $V = 1$ in noise-free limit)<br>$0$ （無雑音極限で理想値 $V = 1$ ） | **$\approx \frac{\pi^2}{2n^2}$** (hard physical floor)<br>**$\approx \frac{\pi^2}{2n^2}$**（越えられない物理的床） |
+| **Phase-Sweep Step Ratio ($\Delta I_{\max}/I_0$)**<br>位相掃引ステップジャンプ比 | $0$ (infinitesimally smooth curve)<br>$0$ （無限に滑らかな連続曲線） | **$\approx \frac{\pi}{n}$** (quantized staircase plateaus)<br>**$\approx \frac{\pi}{n}$**（量子化された階段プラトー） |
 | **Moiré Resonance Nodes**<br>モアレ共鳴の選択則 | None (uniform across all ratios)<br>なし（すべての周波数比で一様） | **Multiples of $6, 12, 24, 30$** ($D_4, F_4, H_4$ nodes)<br>**$6, 12, 24, 30$ の整数倍**（対称性ノード） |
 
 ## Appendix: Numerical Simulation Source Code (Python)

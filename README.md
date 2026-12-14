@@ -12,7 +12,7 @@ All algebraic operations in this framework—specifically cyclic frame-rate rota
 
 ### 2. Post-Hoc Nature of Physical Scales (物理的スケールの事後性)
 Dimensional quantities (length, time, mass, energy) are neither axioms nor derived outputs of this model. Rather, physical scales are *post-hoc* interpretive labels assigned only when an external observer introduces a reference yardstick. Consequently, quantitative fitting to dimensional experimental values is explicitly **out of scope**.
-長さ・時間・質量・エネルギーなどの次元を持つ物理量は、本モデルの公理でも導出対象でもない。物理的スケールとは、観測者が外部の参照基準（ものさし）を導入した際に事後的に貼り付けられる解釈ラベルにすぎない。したがって、次元付き実験値への定量的フィッティングは本体系の**適用範囲外（Out of Scope）**とする。
+長さ・時間・質量・エネルギーなどの次元を持つ物理量は、本モデルの公理でも導出対象でもない。物理的スケールとは、観測者が外部の参照基準（ものさし）を導入した際に事後的に貼り付けられる解釈ラベルにすぎない。したがって、次元付き実験値への定量的フィッティングは本体系の **適用範囲外（Out of Scope）** とする。
 
 ### 3. Criteria for Structural & Topological Evaluation (構造的・トポロジカルな検証基準)
 The validity of this framework is evaluated solely by its discrete algebraic consistency and structural invariants across scales:
@@ -48,10 +48,10 @@ This white paper reformulates the "wave interference fringes" observed in double
 4. **Experimental Testability of the $C_n$ Frame Rate:** Unlike the continuous limit ($n \to \infty$), a finite division number $n$ leaves measurable signatures—extinction ratio limits (residual dark-fringe intensity), stepped plateaus during phase sweeps, and spatial moiré beats against a detector grid—allowing $n$ to be deduced experimentally.
 
 **日本語:**  
-本白書は、二重スリット実験および量子消しゴム実験において観測される「波動干渉縞」を、空間を伝播する連続的な物理的波としてではなく、**離散的な循環フレームレート $C_n$ 上のサンプリング残像（位相平均化）**として再定式化するものである。基礎となる状態空間を恒等演算子の直交分解 $P_1 + P_2 = 1$ （ $P_1 P_2 = 0$ ）によって記述することで、以下の現象が追加の神秘的仮定なしに純粋な代数・幾何学的操作として導かれる。
+本白書は、二重スリット実験および量子消しゴム実験において観測される「波動干渉縞」を、空間を伝播する連続的な物理的波としてではなく、 **離散的な循環フレームレート $C_n$ 上のサンプリング残像（位相平均化）** として再定式化するものである。基礎となる状態空間を恒等演算子の直交分解  $P_1 + P_2 = 1$  （ $P_1 P_2 = 0$ ）によって記述することで、以下の現象が追加の神秘的仮定なしに純粋な代数・幾何学的操作として導かれる。
 
 1. **干渉縞の創発：** 毎回異なる離散位相 $k \in C_n$ を経て着弾する単一粒子の軌跡が、 $P_1$ 射影面上で統計的に位相平均化されることで、連続的な干渉縞（残像）を形成する。
-2. **経路特定による縞の消失：** 経路情報の確定は、経路間の相対位相自由度を担っていた $P_2$ 空間の**アポトーシス（不要な自由度の自発的消去）**を引き起こし、干渉項を消滅させる。
+2. **経路特定による縞の消失：** 経路情報の確定は、経路間の相対位相自由度を担っていた $P_2$ 空間の **アポトーシス（不要な自由度の自発的消去）** を引き起こし、干渉項を消滅させる。
 3. **量子消しゴムの相補性：** $+45^\circ$ と $-45^\circ$ の直交基底への再射影（ $P_1, P_2$ ）は、互いに明暗が反転した2つの相補的な干渉縞を分離抽出し、両者を合算（ $P_1 + P_2 = 1$ ）すると再び縞が完全に相殺される。
 4. **$C_n$ フレームレートの実験的検証可能性：** 連続極限（ $n \to \infty$ ）とは異なり、有限の分割数 $n$ は「消光比の限界（暗線の底上げ）」「位相スイープ時の階段状プラトー」「サンプリング格子とのモアレ（空間ビート）」として実験的に逆算・特定可能である。
 
@@ -110,7 +110,7 @@ While a single impact is merely a discrete point, accumulating samples over $N \
 Placing detectors immediately after the slits to identify Slit $A$ versus Slit $B$ enforces a local boundary condition on the total space $1$. Consequently, the degrees of freedom in $P_2$ that maintained the relative phase $\Delta\theta \in C_n$ between the two paths undergo **apoptosis ($P_2 \to 0$)**. With the cyclic phase link severed, the sampling sequences through Slit $A$ and Slit $B$ decouple into two independent classical paths, reducing the afterimage to a simple sum of single-peak distributions $I_A(x) + I_B(x)$.
 
 **日本語:**  
-スリット直後に検出器を配置し、「スリット $A$ かスリット $B$ か」を特定する操作は、全空間 $1$ に対して局所的な境界条件を強制する操作である。これにより、両経路間の位相差 $\Delta\theta \in C_n$ を保持していた $P_2$ 空間の自由度が**アポトーシス（自発的消去： $P_2 \to 0$ ）**を起こす。 $P_2$ という位相の接続環が切断された結果、スリット $A$ とスリット $B$ のサンプリング系列は独立した2つの古典的パスに分断され、残像は単峰分布の単純和 $I_A(x) + I_B(x)$ へと退化する。
+スリット直後に検出器を配置し、「スリット $A$ かスリット $B$ か」を特定する操作は、全空間 $1$ に対して局所的な境界条件を強制する操作である。これにより、両経路間の位相差 $\Delta\theta \in C_n$ を保持していた $P_2$ 空間の自由度が **アポトーシス（自発的消去： $P_2 \to 0$ ）** を起こす。 $P_2$ という位相の接続環が切断された結果、スリット $A$ とスリット $B$ のサンプリング系列は独立した2つの古典的パスに分断され、残像は単峰分布の単純和 $I_A(x) + I_B(x)$ へと退化する。
 
 ---
 
